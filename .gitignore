@@ -49,3 +49,6 @@ __pycache__/
 
 # generated data too big for git
 data-pipeline/out/
+
+# blueprint submission (third-party branding): keep local only
+Explain-My-Number_Blueprint-Submission.*
